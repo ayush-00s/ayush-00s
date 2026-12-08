@@ -34,7 +34,7 @@
 
 ## 🏆 Achievements
 
-- 🥈 **2nd Place** — Projectoria 2.0 by GeeksforGeeks (AI-powered classroom Q&A system)
+- 🥈 **1st Place** — Projectoria 2.0 by GeeksforGeeks (AI-powered classroom Q&A system)
 - 🤖 **Amazon ML Challenge** — Feature engineering & embedding creation for ML models
 - 📜 **NPTEL Certified** — Natural Language Processing (May 2026)
 
